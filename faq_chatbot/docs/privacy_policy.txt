@@ -1,0 +1,146 @@
+SkillPulse Privacy Policy
+Effective Date: August 20, 2023
+
+This Privacy Policy applies to information that The SkillPulse, a Delaware corporation (“SkillPulse,” “our,” “we” or “us”) collects on www.skillpulse.co or any related website, mobile application, or service in or to which this Agreement is linked or referenced (collectively, the “Services”).
+
+Your privacy is important to us. Please read this Privacy Policy to learn about the information that SkillPulse collects from you and how SkillPulse uses that information. By using the Services, you consent to the practices described in this Privacy Policy.
+
+Scope
+
+This Privacy Policy describes the information that SkillPulse collects (directly or indirectly) and why we collect it, what we do with the information we collect and how you can manage your Personal Data (defined below).
+
+This Privacy Policy does not apply to any website or service that does not display or link to this Privacy Policy.
+
+This Privacy Policy is incorporated into and made a part of SkillPulse’s Terms of Service. If you have not done so already, please also review the Terms of Service.
+
+Information We Collect
+
+Personal Data is information that directly or indirectly identifies you, such as your name, email address, mailing address, and phone number.
+
+Other Information is information that, by itself, does not individually identify you, such as browser type, operating system, the web pages you viewed and how long you viewed them.
+
+We may link together different types of Other Information or link Other Information to Personal Data. If linked information directly or indirectly identifies an individual person, SkillPulse treats the linked information as Personal Data.
+
+In this Privacy Policy, to “ process ” Personal Data means to perform any operation on Personal Data, whether or not by automated means, such as collection, recording, organizing, storing, adapting, use, disclosure, combining, erasing or destroying.
+
+How We Collect Information
+
+SkillPulse collects information:
+
+When you register for the Services: When you register for the Services, we collect your name, email, profile picture (optional) and biographical information (optional).
+
+When you use the Services: We may ask for contact information such as your name, address, telephone number, email address, contact preferences, employer/company, and other information related to your interests. We collect this information so that we may: keep you informed about the SkillPulse and provide you with information on our products and services.
+
+Audio and Video Consent & Release: When you participate as either a learner or coach we will collect audio and video recordings (collectively, “Recordings”) of each practice as well as Recordings of meetings (if you opt in for Live Meeting Analysis). Users can disable the camera but not the audio during meetings.
+
+You understand and consent to the use and release of the Recordings by SkillPulse. You understand that the Recording are used:
+
+To provide you with personal graded feedback on your communication skills;
+To train SkillPulse’s artificial intelligence to improve the user experience; and
+For SkillPulse’s internal research purposes
+Your name and image in connection with the Recordings will not be used for any other purpose. Recordings will be stored on SkillPulse systems until you decide to delete them.
+
+Through Server Logs: A server log is a list of the activities that a server performs. SkillPulse’s servers automatically collect and store in server logs your search queries, Internet Protocol (IP) address, hardware settings, browser type, browser language, the date and time of your request and referral URL and certain cookies that identify your browser or SkillPulse account.
+
+From Your Computer, Tablet or Mobile Telephone: We collect information about your computer, tablet or mobile telephone (“Device”), such as model, operating system version, mobile network information, internet service provider and similar identifiers. SkillPulse may associate your Device information with your SkillPulse account. We may collect and store information (including Personal Data) on your Device through browser web and web application data caches. Certain Services may collect this data even when you are not actively using the Services.
+
+Through Data Collection Technology: We use cookies, pixel tabs (also known as web beacons, flash cookies and clear GIFs) and similar technology (“Data Collection Technology”) to automatically collect information (including Other Information) about you when you use the Services. Please read below to learn more about how SkillPulse uses Data Collection Technology. SkillPulse generally does not treat Other Information as Personal Data unless required by applicable law.
+
+Data Collection Technology
+
+Data Collection Technology collects all sorts of information, such as how long you spend on various web pages in the Services, which web pages you view, your search queries, error and performance reports, as well as Device identifier or IP address, browser type, time zone and language settings and operating system. Data Collection Technology deployed through the Services includes cookies and web beacons.
+
+Web Beacons: A web beacon (also called a pixel tag or clear GIF) is computer code that communicates information from your device to a server. Some of SkillPulse’s content and emails may contain embedded web beacons that allow a server to read certain types of information from your Device, allow us to count the number of people who have viewed content, to know when you opened an email message and the IP address of your Device. Web beacons help SkillPulse develop statistical information to provide better and more personalized content.
+
+Cookies: Cookies are small text files that are sent to or accessed from your web browser or your computer’s hard drive. A cookie typically contains the name of the domain (internet location) from which the cookie originated, the “lifetime” of the cookie (i.e., when it expires) and a randomly generated unique number or similar identifier. A cookie also may contain information about your computer, such as user settings, browsing history and activities conducted while using the Services.
+
+The Services use the following cookies:
+
+Strictly necessary cookies, which are required for the operation of the Services. Without them, for example, you would not be able to register or log in for the Services that SkillPulse offers.
+Analytical/performance cookies, which allow SkillPulse to recognize and count the number of visitors, learn how visitors navigate the Services and improve the Services.
+Functionality cookies, which SkillPulse uses to recognize you when you return to the Services.
+To learn more about cookies and web beacons, visit www.allaboutcookies.org.
+
+SkillPulse also uses analytics services, such as Google Analytics, to collect Other Information. Generally analytics services do not identify individual users. Many analytics services allow you to opt out of data collection. For example, to learn more about Google Analytics practices and to opt out, visit www.google.com/settings/ads or by downloading the Google Analytics opt-out browser add-on at https://tools.google.com/dlpage/gaoptout.
+
+How SkillPulse Uses Data Collection Technology: Some Data Collection Technology is deployed by SkillPulse when you visit the Services. Other Data Collection Technology is deployed by third parties with which SkillPulse partners to deliver the Services. Data Collection Technology helps us improve your experience of the Services by measuring the success of marketing campaigns, compiling statistics about use of the Services and helping us analyze technical and navigational information about the Services. We also may use Data Collection Technology to collect information from the device that you use to access the Services, such as your operating system type, browser type, domain and other system settings, as well as the language your system uses and the country and time zone in which your computer or device is located.
+
+Your Control of Cookies: Some web browsers (including some mobile web browsers) provide settings that allow you to control or reject cookies or to alert you when a cookie is placed on your device. Although you are not required to accept cookies or mobile device identifiers, if you block or reject them, you may not have access to all features available through the Services.
+
+Do Not Track: Some web browsers (including Safari, Internet Explorer, Firefox and Chrome) incorporate a “Do Not Track” (“DNT”) or similar feature that signals to websites that a user does not want to have his or her online activity and behavior tracked. If a website that responds to a particular DNT signal receives the DNT signal, the browser can block that website from collecting certain information about the browser’s user. Not all browsers offer a DNT option and DNT signals are not yet uniform. For this reason, many website operators, including SkillPulse, do not respond to DNT signals.
+
+How We Process Personal Data
+
+SkillPulse processes Personal Data:
+
+To set up and maintain your registration with the Services;
+To evaluate your communication skills;
+To communicate with you;
+To deliver relevant content to you; To provide features through the Services;
+To prevent and investigate fraud and other misuses of the Services;
+To protect our rights and property;
+To operate, manage and improve the Services; and
+To ensure the technical functionality and security of the Services.
+SkillPulse processes Other Information:
+
+To administer and improve the Services and your experience on the Services;
+To analyze trends and gather broad aggregate demographic information;
+To statistically monitor how many people are using the Services or opening our emails;
+To develop, improve and protect the Services; For audience research;
+To audit and analyze the Services; and
+To ensure the technical functionality and security of the Services.
+Third Party Subprocessors: SkillPulse uses the third party companies below (each, a “subprocessor”) to process personal data (i) on behalf of SkillPulse customers; (ii) in accordance with customer instructions as communicated by SkillPulse; and (iii) in strict accordance with the terms of a written contract between SkillPulse and the subprocessor.
+
+SkillPulse imposes obligations on its subprocessors to implement appropriate technical and organizational measures ensuring that the subprocessing of personal data is protected to the standards required by applicable data protection laws.
+
+Subprocessor	Service Provided	Location of Processing	Data Processed
+AWS	Cloud hosting	USA	Information associated with delivery of website content
+How We Share Information
+
+We may share Personal Data collected via the Services with:
+
+Service Providers: SkillPulse may share information with other service providers that perform services on our behalf, such as marketing, payment processing, registration, web hosting, or data storage. SkillPulse will ensure that any service provider with which we share Personal Data agrees to safeguard it in substantially the same manner as SkillPulse has described in this Privacy Policy and in accordance with all applicable laws.
+
+SkillPulse may share Personal Data if SkillPulse is involved in a merger, sale, acquisition, divestiture, restructuring, reorganization, dissolution, bankruptcy or other change of ownership or control (in whole or in part). SkillPulse requires that the shared Personal Data remain subject to the promises made in the then-current Privacy Policy, unless and until you agree to new privacy terms.
+
+Applicable law may require SkillPulse to disclose your Personal Data if: (i) reasonably necessary to comply with legal process (such as a court order, subpoena or search warrant) or other legal requirements; (ii) disclosure would mitigate SkillPulse’s liability in an actual or threatened lawsuit; (iii) necessary to protect legal rights of SkillPulse, users, customers, business partners or other interested parties; or (iv) necessary for the prevention or detection of crime (subject in each case to applicable law).
+
+California Shine the Light Law: California Civil Code Section 1798.83 permits users who are California residents to obtain from us once a year, free of charge, a list of third parties to whom we have disclosed personal information (if any) for direct marketing purposes in the preceding calendar year. If you are a California resident and you wish to make such a request, please send an e-mail with “California Privacy Rights” in the subject line to info@skillpulse.co or write us at: SkillPulse, 160 N Craig ST, STE 204, Pittsburgh, PA 15213.
+
+Children’s Privacy
+
+The Services are not directed to or intended for use by minors. Consistent with the requirements of applicable law, if we learn that we have received any information directly from a minor without his or her parent’s verified consent, we will use that information only to respond directly to that child (or his or her parent or legal guardian) to inform the minor that he or she cannot use the Services and subsequently will delete that information.
+
+California Minors: While the Service is not intended for anyone under the age of 18, if you are a California resident who is under age 18 and you are unable to remove publicly-available content that you have submitted to us, you may request removal by contacting us at: info@skillpulse.co. When requesting removal, you must be specific about the information you want removed and provide us with specific information, such as the URL for each page where the information was entered, so that we can find it. We are not required to remove any content or information that: (1) federal or state law requires us or a third party to maintain; (2) was not posted by you; (3) is anonymized so that you cannot be identified; (4) you don’t follow our instructions for removing or requesting removal; or (5) you received compensation or other consideration for providing the Content or information. Removal of your content or information from the Service does not ensure complete or comprehensive removal of that content or information from our systems or the systems of our service providers. We are not required to delete the content or information posted by you; our obligations under California law are satisfied so long as we anonymize the content or information or render it invisible to other users and the public.
+
+Security of Personal Data
+
+SkillPulse takes precautions intended to help protect information that we process but no system or electronic data transmission is completely secure. Any transmission of your Personal Data is at your own risk and we expect that you will use appropriate security measures to protect your Personal Data.
+
+You are responsible for maintaining the security of your account credentials for the Services. SkillPulse will treat access to the Services through your account credentials as authorized by you. Unauthorized access to password-protected or secure areas is prohibited and may lead to criminal prosecution. We may suspend your use of all or part of the Services without notice if we suspect or detect any breach of security. If you believe that information you provided to us is no longer secure, please notify us immediately using the contact information provided below.
+
+If we become aware of a breach that affects the security of your Personal Data, we will provide you with notice as required by applicable law. To the extent permitted by applicable law, SkillPulse will provide any such notice that SkillPulse must provide to you at your account’s email address. By using the Services, you agree to accept notice electronically.
+
+We retain Personal Data in identifiable form only for as long as necessary to fulfill the purposes for which the Personal Data was provided to SkillPulse or, if longer, to comply with law legal obligations, to resolve disputes, to enforce agreements and similar essential purposes.
+
+Your Choices About Your Personal Data
+
+Accessing or Updating Your Personal Information – The easiest way to correct or delete certain Personal Data that you have provided to the Services is to log in to your account and enter the necessary changes in your profile settings. If you have additional questions regarding access to your Personal Data or to correct an error or omission in your Personal Data by contacting us at info@skillpulse.co or write us at: SkillPulse, 160 N Craig ST, STE 204., Pittsburgh, PA 15213. We will make good faith efforts to resolve requests to correct inaccurate information except where the request is unreasonable, requires disproportionate technical effort or expense, jeopardizes the privacy of others, or would be impractical. If you are not a registered user, SkillPulse may take reasonable steps to verify your identity before providing access to Personal Data.
+
+Notice to International Users
+
+The Site is operated by SkillPulse in the United States but the information that you provide is accessible to affiliates, vendors and suppliers in other countries. If you are visiting the Site from a country other than the United States, your communication with SkillPulse will necessarily result in the transfer of information across international boundaries. The level of legal protection for Personal Information is not the same in all countries. If you are using the Site from outside of the United States, by providing your Personal Information to us, you consent to the transfer of your Personal Information to the United States for processing consistent with this Privacy Policy in the United States and in any country to which we may transfer your information in the course of our business operations.
+
+Changes to the Privacy Policy
+
+If we change this Privacy Policy, we will post the updated Privacy Policy and its effective date on this page. If SkillPulse makes material changes that reduce your privacy rights, SkillPulse will notify you in advance by sending you an email and/or by posting a notice in the Services.
+
+How to Contact Us
+
+If you have any questions, comments, or concerns about how we handle your Personal Data, then you may contact us at info@skillpulse.co or write to us at:
+
+SkillPulse
+160 N Craig ST, STE 204
+Pittsburgh, PA USA 15213
++1 (412) 228-0289
+info@skillpulse.co

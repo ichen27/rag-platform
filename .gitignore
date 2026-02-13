@@ -1,0 +1,29 @@
+# OS
+.DS_Store
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Environments
+venv/
+.venv/
+
+# Node
+node_modules/
+
+# Chroma / vector DBs (large binary)
+chroma_db/
+data_narration/src/backend/chroma_db/
+faq_chatbot/src/backend/chroma_db/
+
+
+

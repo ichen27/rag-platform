@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkillPulse FAQ Chatbot</title>
+
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <!-- App Styles (brand header + colors) -->
+    <link href="/css/style.css" rel="stylesheet" />
+    <!-- Chat Widget Styles -->
+    <link href="/css/chat.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="header">
+        <div class="header-inner">
+          <div class="brand">
+            <span class="brand-text">SkillPulse</span>
+          </div>
+          <nav class="nav" aria-label="Main">
+            <a class="nav-item nav-item--active" href="#">
+              <span class="nav-icon nav-icon--pill"></span>
+              <span class="nav-label">Dashboard</span>
+            </a>
+            <a class="nav-item" href="#">
+              <span class="nav-icon nav-icon--diamond"></span>
+              <span class="nav-label">Learning</span>
+            </a>
+            <a class="nav-item" href="#">
+              <span class="nav-icon nav-icon--triangle"></span>
+              <span class="nav-label">Meetings</span>
+            </a>
+          </nav>
+          <div class="user">
+            <span class="user-name">User</span>
+            <span class="avatar"></span>
+          </div>
+        </div>
+      </header>
+
+      <main class="main">
+        <section class="courses-section">
+          <div class="section-top">
+            <h1 class="page-title">Courses</h1>
+            <button type="button" class="btn-cta">Continue Lesson</button>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Course status">
+            <button type="button" class="tab-btn tab-btn--active" aria-selected="true">Assigned</button>
+            <button type="button" class="tab-btn" aria-selected="false">In Progress</button>
+            <button type="button" class="tab-btn" aria-selected="false">Completed</button>
+          </div>
+
+          <div class="course-grid">
+            <button type="button" class="course-card">
+              <div class="thumb thumb--people">
+                <span class="badge badge--assigned">Assigned</span>
+                <span class="more">⋮</span>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">About Yourself</h3>
+                <p class="card-text">Deliver an elevator pitch, introduce yourself, talk about your personal interests, and talk about…</p>
+                <div class="meta">
+                  <span class="meta-label">Topic</span>
+                  <span class="chip">Career Readiness</span>
+                  <span class="meta-label">Teams</span>
+                  <span class="chip chip--gold">Interns 25–56</span>
+                </div>
+              </div>
+            </button>
+
+            <button type="button" class="course-card">
+              <div class="thumb thumb--signs">
+                <span class="badge badge--assigned">Assigned</span>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">About the Past and Future</h3>
+                <p class="card-text">Talk about your career’s past and future and your short and long‑term career goals</p>
+                <div class="meta">
+                  <span class="meta-label">Topic</span>
+                  <span class="chip">Career Readiness</span>
+                  <span class="meta-label">Teams</span>
+                  <span class="chip chip--gold">Interns 25–56</span>
+                </div>
+              </div>
+            </button>
+
+            <button type="button" class="course-card">
+              <div class="thumb thumb--chess">
+                <span class="badge badge--assigned">Assigned</span>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Challenges, Constraints, Risks, and Ambiguity</h3>
+                <p class="card-text">Dealing with difficult sets of behavioral interview questions—challenges, deadlines, constraints…</p>
+                <div class="meta">
+                  <span class="meta-label">Topic</span>
+                  <span class="chip">Career Readiness</span>
+                  <span class="meta-label">Teams</span>
+                  <span class="chip chip--gold">Interns 25–56</span>
+                </div>
+              </div>
+            </button>
+          </div>
+        </section>
+
+        <section class="topics-section">
+          <h2 class="topics-title">COURSE TOPICS</h2>
+          <div class="topics-grid">
+            <button type="button" class="topic-card">
+              <div class="topic-thumb topic-thumb--team"></div>
+              <div class="topic-content">
+                <h3 class="topic-title">Career Readiness</h3>
+                <p class="topic-desc">Achieve the career of your dreams. Equip yourself with the skills needed to nail every interview.</p>
+                <div class="topic-meta"><span class="count">9 COURSES</span><span class="more-link">Learn More</span></div>
+              </div>
+            </button>
+
+            <button type="button" class="topic-card">
+              <div class="topic-thumb topic-thumb--comm"></div>
+              <div class="topic-content">
+                <h3 class="topic-title">Communication Skills Development</h3>
+                <p class="topic-desc">Dive deep into the communication skills needed to become a powerful communicator.</p>
+                <div class="topic-meta"><span class="count">10 COURSES</span><span class="more-link">Learn More</span></div>
+              </div>
+            </button>
+
+            <button type="button" class="topic-card">
+              <div class="topic-thumb topic-thumb--mountain"></div>
+              <div class="topic-content">
+                <h3 class="topic-title">Personal Growth</h3>
+                <p class="topic-desc">Drive your professional success internally and externally with our selection of communication courses.</p>
+                <div class="topic-meta"><span class="count">13 COURSES</span><span class="more-link">Learn More</span></div>
+              </div>
+            </button>
+
+            <button type="button" class="topic-card">
+              <div class="topic-thumb topic-thumb--studio"></div>
+              <div class="topic-content">
+                <h3 class="topic-title">Practice Scenarios: Customer Experience</h3>
+                <p class="topic-desc">Become a master communicator with these micro scenarios in customer experience.</p>
+                <div class="topic-meta"><span class="count">10 COURSES</span><span class="more-link">Learn More</span></div>
+              </div>
+            </button>
+
+            <button type="button" class="topic-card">
+              <div class="topic-thumb topic-thumb--climb"></div>
+              <div class="topic-content">
+                <h3 class="topic-title">Practice Scenarios: Leadership</h3>
+                <p class="topic-desc">Become a master communicator with these micro scenarios in leadership.</p>
+                <div class="topic-meta"><span class="count">10 COURSES</span><span class="more-link">Learn More</span></div>
+              </div>
+            </button>
+
+            <button type="button" class="topic-card">
+              <div class="topic-thumb topic-thumb--sales"></div>
+              <div class="topic-content">
+                <h3 class="topic-title">Practice Scenarios: Sales</h3>
+                <p class="topic-desc">Become a master communicator with these micro scenarios in sales.</p>
+                <div class="topic-meta"><span class="count">10 COURSES</span><span class="more-link">Learn More</span></div>
+              </div>
+            </button>
+
+            <button type="button" class="topic-card">
+              <div class="topic-thumb topic-thumb--present"></div>
+              <div class="topic-content">
+                <h3 class="topic-title">Presenting</h3>
+                <p class="topic-desc">Become a master at everything presentation related, from pitching to creating narratives.</p>
+                <div class="topic-meta"><span class="count">3 COURSES</span><span class="more-link">Learn More</span></div>
+              </div>
+            </button>
+
+            <button type="button" class="topic-card">
+              <div class="topic-thumb topic-thumb--quick"></div>
+              <div class="topic-content">
+                <h3 class="topic-title">Quick Practice</h3>
+                <p class="topic-desc">Record yourself and practice any scenario you’d like to master the skills to convey your message.</p>
+                <div class="topic-meta"><span class="count">1 COURSES</span><span class="more-link">Learn More</span></div>
+              </div>
+            </button>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- AI Chat Widget -->
+    <div id="chat-widget" class="chat-widget">
+      <div id="chat-toggle" class="chat-toggle">
+        <i class="bi bi-chat-dots"></i>
+      </div>
+      <div id="chat-window" class="chat-window">
+          <div class="chat-header">
+          <div class="chat-header-info">
+            <i class="bi bi-robot"></i>
+            <span>SkillPulse Assistant</span>
+          </div>
+          <button id="chat-close" class="chat-close">
+            <i class="bi bi-x"></i>
+          </button>
+        </div>
+        <div id="chat-messages" class="chat-messages">
+          <div class="message bot-message">
+            <div class="message-content">
+              <p>Hello! I'm your SkillPulse assistant. How can I help you today?</p>
+            </div>
+          </div>
+        </div>
+        <div class="chat-input-container">
+          <input
+            type="text"
+            id="chat-input"
+            class="chat-input"
+            placeholder="Ask me anything about programming..."
+          />
+          <button id="chat-send" class="chat-send">
+            <i class="bi bi-send"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="js/chat.js"></script>
+  </body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Data Narration Dashboard - Focus of the Day</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="header">
+        <div class="header-inner">
+          <div class="brand">
+            <img class="brand-logo" src="/resources/logo.png" alt="Logo" />
+          </div>
+          <nav class="nav" aria-label="Main">
+            <a class="nav-item nav-item--active" href="#">
+              <span class="nav-icon nav-icon--pill"></span>
+              <span class="nav-label">Dashboard</span>
+            </a>
+            <a class="nav-item" href="#">
+              <span class="nav-icon nav-icon--diamond"></span>
+              <span class="nav-label">Learning</span>
+            </a>
+            <a class="nav-item" href="#">
+              <span class="nav-icon nav-icon--triangle"></span>
+              <span class="nav-label">Meetings</span>
+            </a>
+          </nav>
+          <div class="user">
+            <span class="user-name">User</span>
+            <span class="avatar"></span>
+          </div>
+        </div>
+      </header>
+
+      <main class="dashboard">
+        <div class="welcome">
+          <div class="welcome-title">Welcome back <span class="user-name">User</span></div>
+          <div id="nudgeText" class="welcome-quote">—</div>
+          <div id="microQuote" class="micro-quote"></div>
+        </div>
+        <section class="grid-two">
+          <section class="focus-card primary">
+          <div class="focus-header">
+            <h2>Focus of the Day</h2>
+            <button id="refreshBtn" class="refresh icon-btn" title="Refresh">↻</button>
+          </div>
+          <div id="status" class="status"></div>
+          <div class="focus-content">
+            <div class="overview">
+              <h3>Your Performance</h3>
+              <div id="keyTakeaway" class="takeaway">—</div>
+              <p id="overviewText">Loading...</p>
+            </div>
+            <div class="recommendations">
+              <h3>Today’s Action Plan</h3>
+              <ul id="recsList"></ul>
+              <div class="freestyle-cta">
+                <a id="freestyleBtn" class="btn btn-primary" href="/learning?course=freestyle" target="_blank" rel="noopener">Practice in Freestyle</a>
+              </div>
+            </div>
+          </div>
+          </section>
+          <section class="roadmap-card">
+            <div class="focus-header">
+              <h2>Today's Roadmap</h2>
+            </div>
+            <div class="progress-wrap" aria-label="Roadmap progress">
+              <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <div id="roadmapProgressBar" class="progress-bar" style="width: 0%"></div>
+              </div>
+              <div id="roadmapProgressLabel" class="progress-label">0% complete</div>
+            </div>
+            <ul id="roadmapList" class="roadmap"></ul>
+          </section>
+        </section>
+
+        <!-- Static analysis cards (visual replicas) -->
+        <section class="analysis-grid">
+          <article class="card analysis-card">
+            <div class="card-header">
+              <h3>Skills Analysis</h3>
+            </div>
+            <div class="card-body img-body">
+              <img src="/analytics/skills.png" alt="Skills Analysis" />
+            </div>
+          </article>
+
+          <article class="card analysis-card">
+            <div class="card-header">
+              <h3>Activity</h3>
+            </div>
+            <div class="card-body img-body">
+              <img src="/analytics/activity.png" alt="Activity" />
+            </div>
+          </article>
+
+          <article class="card analysis-card analysis-card--wide">
+            <div class="card-header">
+              <h3>Performance</h3>
+            </div>
+            <div class="card-body img-body">
+              <img src="/analytics/performance.png" alt="Performance" />
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="/js/main.js"></script>
+  </body>
+  </html>
+
+

@@ -1,0 +1,45 @@
+SKILLPULSE FREQUENTLY ASKED QUESTIONS
+========================================
+
+OVERVIEW
+--------
+Clear communication is our top priority. Have a question about SkillPulse? Browse through the FAQs to find the answer.
+
+PRODUCT COMPARISON
+==================
+
+Q: Is this like Gong or Chorus?
+A: No - not at all. Gong analyzes audio/text to help people understand where a sales call went well or poorly. SkillPulse analyzes communication effectiveness to make sure you blend critical speaking elements like voice intonation, audio/text, facial expressions, gestures, and many other factors so you can deliver your message in an impactful way. Gong helps you improve your deal navigation. We help you attract and close more deals.
+
+PERFORMANCE & SCORING
+=====================
+
+Q: How does SkillPulse score performance?
+A: Utilizing a massive number of industry-based communication scoring methods, we analyze your performance on your delivery and content to sync with best practices for effective message delivery.
+
+Q: How effective is SkillPulse?
+A: On average, our users see their skills improve by 16% after just 4 practices, and 5 times better long-term improvement when compared to traditional training methods. Each practice takes about 5-10 minutes.
+
+TEAM FEATURES
+=============
+
+Q: Can I use SkillPulse with my teams?
+A: Absolutely. SkillPulse provides you with manager and admin rights to organize your teams according to their reporting structure, gain insights on their performance, share best practices, and coach your team members using actionable communication intelligence.
+
+DEVICE COMPATIBILITY
+====================
+
+Q: Can I use SkillPulse on my mobile phone or tablet?
+A: Yes! SkillPulse functions across all platforms.
+
+BUSINESS INTEGRATION
+====================
+
+Q: How can I integrate SkillPulse in my business?
+A: Whether you're looking for something as simple as a Chrome extension, or need to connect to critical applications or LMSs, we provide various APIs to make using SkillPulse as easy as possible.
+
+KEY STATISTICS
+==============
+- Average skill improvement: 16% after just 4 practices
+- Practice duration: 5-10 minutes each
+- Long-term improvement: 5x better than traditional training methods

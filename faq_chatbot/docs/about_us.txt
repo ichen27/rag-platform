@@ -1,0 +1,79 @@
+SKILLPULSE - ABOUT US
+==================
+
+COMPANY MISSION
+===============
+Creating a World of Super Communicators
+
+We're all born with kinesic and paralinguistic skills to express ourselves. SkillPulse helps people develop and control those skills and align them with the content of the message they want to share. The end result is a more impactfully delivered message that people remember and the basis on which they will take action.
+
+Communication is at the very heart of everything we do.
+
+OUR STORY
+=========
+
+ORIGINS AND EVOLUTION
+---------------------
+SkillPulse began as an AI-based communication skills solution to help graduate students prepare for presentations, interview with prospective employers, and generally provide a platform to improve communication skills as they moved into the business world. The word spread and SkillPulse quickly became a hit with university students at all levels. After being used by, and perfected for, students, it became clear that SkillPulse had a place outside the academic community.
+
+COMMERCIAL EXPANSION
+-------------------
+Research showed that organizations of all types and sizes were losing billions of dollars in lost sales, and organizational productivity. SkillPulse took steps to make our solution commercial-grade ready. The results of this decision proved to be a win-win-win. Our customers have realized measurable improvement in their business outcomes, individuals using SkillPulse have been empowered, and our company continues to grow. We remain very excited about the future as we continue to serve the market by delivering more products and services to meet the communication skills development needs of people and organizations around the world.
+
+OUR VISION
+==========
+To empower every person and every organization all over the world to effectively communicate their message.
+
+At SkillPulse, we believe that communication is at the very heart of everything we do. We appreciate that everyone has something important to say in every aspect of their lives, forever. We understand the importance of communication in business and our personal lives. We know that people everywhere want to hear and understand that message.
+
+SkillPulse is dedicated to the success of the individual and the organization, regardless if they are one and the same.
+
+LEADERSHIP TEAM
+===============
+
+JJ XU
+Chief Executive Officer
+
+ALBERT TOPDJIAN
+Chief Product Officer
+
+YI XU
+Chief Technology Officer
+
+COMPANY PHILOSOPHY
+==================
+SkillPulse is led by a diverse team of technology and business experts who are passionate about the art and science of communication. Our passion for effective communication is dedicated to making our customers successful, and growing our company with best-in-class talent.
+
+PRICING PLANS
+=============
+
+FREE PLAN
+---------
+Price: $0/month
+*No credit card required
+
+Description: Discover what SkillPulse can do for you and your organization.
+
+What's included:
+- AI-generated feedback and coaching reports
+- 1 practice scenario
+- Meeting uploads
+- Progress tracking
+
+ENTERPRISE PLAN (MOST POPULAR)
+------------------------------
+Description: Scale your business, increase productivity, and work across your entire organization, with support, security and control, at scale.
+
+Everything in Free plus:
+- Volume pricing
+- Zoom and Teams meetings integration
+- Customizable learning modules and scenarios
+- Unlimited access to our AI upgrades
+- Manager dashboards for team management
+- Agile integration
+- Access to 30+ training modules
+- Custom SSO configuration
+- Ongoing responsive tech support
+- API integrations
+
+Contact: Talk to us for pricing and implementation

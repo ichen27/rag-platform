@@ -1,0 +1,300 @@
+SKILLPULSE COMPLETE USER GUIDE
+==========================================
+
+CONTACT INFORMATION
+------------------
+Email: contact@skillpulse.co
+Address: 160 N Craig ST, STE 204, Pittsburgh, PA USA 15213
+Support Hours: Monday-Friday, 9:00AM - 6:00PM ET
+Response Time: Within 24 hours
+
+BASIC FUNCTIONALITY
+===================
+
+LOGIN & ACCESS
+--------------
+How to log in using your organization's SSO:
+1. Navigate to log in with your org
+2. You can also access this through the normal login page by clicking the "log in with your org" (key icon) under the "sign up" area
+3. Enter the domain of your organization in the text box
+4. If you do not know your organization's domain, reach out to your team lead and/or IT administrator
+5. Click "Continue"
+6. You will be redirected to sign-in using your organization credentials
+
+DEVICE COMPATIBILITY
+--------------------
+Mobile Device Support:
+- SkillPulse works on all mobile devices using a standard browser
+- Functionality is limited to taking courses and recording practices
+
+Browser Support:
+- Google Chrome
+- Microsoft Edge
+
+VIDEO RECORDING
+---------------
+Recording Length Requirements:
+- Minimum: Approximately 1 minute (recommended)
+- Maximum: No limit (longer videos take more time to process)
+
+How to record a private video:
+1. Navigate to the "Learning" page
+2. Click on the "Freestyle" icon in the bottom right of your screen (the camera icon)
+
+How to download your recorded video:
+1. Open up a meeting or practice report
+2. Right click over the video player
+3. Click "Save video as"
+4. Save the video to your computer
+
+PRIVACY & ACCESS CONTROL
+------------------------
+Who can see your recordings:
+- "Freestyle" recordings: Always private and only accessible by you
+- "Learning" module recordings: Viewable by anyone with "Manager" role on your teams
+- Live "Meetings" reports: Viewable by anyone with "Manager" role on your teams
+- "Member" access: Cannot view any recordings or meeting reports
+
+NAVIGATION & WORKFLOW
+=====================
+
+REQUESTING FEEDBACK
+-------------------
+How to request feedback from managers:
+1. Open up a recording report from one of your courses
+2. Navigate to the top bar of the report
+3. Click the button that says "Request Feedback" (a notification will be sent to all the "Managers" you selected from the list)
+
+VIEWING FEEDBACK
+----------------
+How to view feedback from managers:
+1. Scroll down to the bottom of your user "Dashboard" to the card titled "Feedback"
+2. Click the "Received" tab to view reports that have been reviewed by your manager
+3. Open a report that contains feedback
+4. You will see the manager's feedback on the "Overview" page near the video playback
+
+VIEWING PRACTICE RECORDINGS
+---------------------------
+From your courses:
+1. Navigate to the course where you'd like to view the recordings of
+2. Click into the course
+3. Click on "Course Analytics" above the lesson
+4. Scroll to the "Practice History" table to view your recordings
+
+From "Freestyle":
+1. In your header bar, navigate to your "Learning" page
+2. Click on the "Freestyle" icon in the bottom right of your page (the camera icon)
+3. Navigate to the top left of the "Freestyle" window and click the "Practice History" button
+
+From your "Dashboard":
+1. Scroll down to the bottom to the "Recent Recordings" card
+2. Click "Practices"
+3. Click "View All" at the bottom of the list to view all your recordings
+
+UPLOADING ZOOM RECORDINGS
+-------------------------
+How to upload and analyze a Zoom recording:
+1. Log into your Zoom account
+2. Navigate to your "Recordings"
+3. Open your desired recording file by clicking on the "Topic" title
+4. Download the "Gallery view" (with or without shared screen) recording from the Zoom website
+   Note: If you do not have a gallery view recording, go into your Zoom recording settings to include gallery view in future recordings
+5. In the top bar of your SkillPulse account, navigate to your "Meetings" page
+6. Click the upload button in the top right area of the "Meetings" card near the bottom of the page
+7. Select the file you want to upload by dragging and dropping the file or by browsing your file explorer
+8. You will be prompted to create a "Digital Profile" if this is your first time uploading a recording
+9. Allow SkillPulse to upload the video
+10. Press "Analyze"
+11. You can now exit the window while the recording is analyzed in the background
+
+UPLOADING MICROSOFT TEAMS RECORDINGS
+------------------------------------
+How to upload and analyze a Microsoft Teams recording:
+1. Open Microsoft Teams
+2. Navigate to "Files", then "My files", then "Recordings"
+3. Download the video you want to have analyzed
+4. In the top bar of your SkillPulse account, navigate to your "Meetings" page
+5. Click the upload button in the top right area of the "Meetings" card near the bottom of the page
+6. Select the file you want to upload by dragging and dropping the file or by browsing your file explorer
+7. You will be prompted to create a "Digital Profile" if this is your first time uploading a recording
+8. Allow SkillPulse to upload the video
+9. Press "Analyze"
+10. You can now exit the window while the recording is analyzed in the background
+
+MANAGER FEATURES
+================
+
+SWITCHING BETWEEN USER AND MANAGER PORTAL
+-----------------------------------------
+How to switch between the user and manager portal:
+1. Click on your profile in the top right of the navigation bar
+2. Click on "Profile Settings"
+3. Then on "Account" in the left area
+4. Then switch the toggle for the "Manager Portal"
+
+Note: If you do not see the "Manager Portal" toggle, it means your account does not have "Manager" permissions. Reach out to another "Manager" on your team to request them to change your role on the team. If you are not in a team and need access to the "Manager Portal", reach out to SkillPulse at info@skillpulse.co.
+
+TEAM MANAGEMENT
+---------------
+How to add team members:
+1. Make sure you are in your "Manager Portal" by switching the toggle in your account settings
+2. Click the three dots by the team name in the left of the header navigation
+3. Click on "Manage Team"
+
+Sending invites manually:
+4. In the "Team Members" table, click Invite and enter in as many email addresses as you'd like
+5. Press space or enter after each email before clicking invite
+6. The user will receive an invite email prompting them to join the team
+
+Send invites with a CSV import:
+4. In the "Team Members" table, click Import, then Choose File
+5. Upload a CSV file containing column names: Email, First Name, and Last Name
+
+How to remove team members:
+1. Make sure you are in your "Manager Portal" by switching the toggle in your account settings
+2. Click the three dots by the team name in the left of the header navigation
+3. Click on "Manage Team"
+4. Hover over the team member you wish to remove
+5. On the right side of the row, click the three dots
+6. Click "Remove from team"
+
+How to change a team member's role to Manager:
+1. Make sure you are in your "Manager Portal" by switching the toggle in your account settings
+2. Click the three dots by the team name in the left of the header navigation
+3. Click on "Manage Team"
+4. Hover over the team member you wish to change their role for
+5. On the right side of the row, click the three dots
+6. Click "Change to Manager"
+
+How to create a team:
+1. Make sure you are in your "Manager Portal" by switching the toggle in your account settings
+2. In the top navigation bar in the left, click the team dropdown
+3. Click "+ New Team" at the bottom of the dropdown to create a new team
+
+How to delete a team:
+1. Make sure you are in your "Manager Portal" by switching the toggle in your account settings
+2. Click the three dots by the team name in the left of the header navigation
+3. Click on "Team Settings"
+4. In the bottom right corner you will see the "Delete Team" button
+
+PERFORMANCE MONITORING
+----------------------
+Viewing team members' performance:
+1. Make sure you are in your "Manager Portal" by switching the toggle in your account settings
+2. In the header nav make sure you are on your "Dashboard"
+3. On either the "Skills", "Activity", or "Performance Analysis" cards, you will see a dropdown titled "Member"
+4. Click on the dropdown arrow
+5. Select the team member you'd like to filter the card analytics for
+
+GIVING FEEDBACK
+---------------
+How to give feedback:
+1. Make sure you are in your "Manager Portal" by switching the toggle in your account settings
+2. Scroll to the bottom of your "Dashboard"
+3. Click on any report under the "Feedback" card in the "Requested" list
+4. With the report open, click "Give Feedback" under the video player on the overview page
+
+Note: When a user requests feedback, you will also receive an email notification and can click the link in the email to directly open the report and give feedback.
+
+COURSE ASSIGNMENT
+-----------------
+How to assign a course:
+1. Make sure you are in your "Manager Portal" by switching the toggle in your account settings
+2. In the header nav, click "Learning"
+3. Click into your topic of choice
+4. In the top right of the course card, hover over the three dots
+5. Click "Assign"
+
+Alternative method:
+6. Click into the course
+7. In the top right you can click the orange button "Assign Course"
+8. Your team will get a notification email that the course was assigned and it will show up in the "Assigned" section on their "Learning" page
+
+LEARNING AND COURSES
+===================
+
+COURSE ACCESS
+-------------
+Can I take any of the courses?
+Yes. Any courses you see within the topics on your "Learning" page can be taken.
+
+COURSE ANALYTICS
+----------------
+How to view course analytics:
+1. Navigate to your "Learning" page
+2. Click into a topic
+3. In the top right of the course card, hover over the three dots
+4. Click "Analytics"
+
+Alternative method:
+5. Click into the course
+6. In the top right area above the lessons, click "Course Analytics"
+
+MEETINGS
+========
+
+REPORT MANAGEMENT
+-----------------
+How to rename your report:
+Note: You can only rename your live meeting analysis reports
+1. Open a report from your "Meetings" page
+2. In the top bar, click the pencil icon next to the title
+3. Change the title text
+4. Click anywhere off the title to save the changes
+
+How to delete your report:
+1. Navigate to your "Meetings" page
+2. In the "Meetings" table, find the meeting you want to delete
+3. While hovering over the row, move your cursor all the way to the right over the three dots
+4. Click the dots, then click "Delete"
+
+LIVE MEETING ANALYSIS
+--------------------
+If you don't want to analyze a live meeting:
+If you have the SkillPulse Zoom or SkillPulse Microsoft Teams integration enabled, simply do not record any meeting that you do not want to be automatically analyzed. If a meeting is analyzed by mistake, you can delete it from your Meetings page using the steps above.
+
+TROUBLESHOOTING
+===============
+
+MANAGER PORTAL ACCESS
+---------------------
+I don't see the "Manager Portal" toggle in my "Account Settings":
+You will only have access to the "Manager Portal" if you have the Manager role on a SkillPulse Team. An existing Manager from a team that you are in can grant you Manager access through their "Manage Team" page.
+
+CAMERA ISSUES
+-------------
+My camera is not recording:
+1. Make sure the appropriate camera source is selected
+2. With a recorder page open, click on the "Settings" under the video recorder
+3. Under "Devices", click the dropdown to select the appropriate camera source
+4. Double check your browser settings to ensure it's recognizing your camera
+
+The recorder is using the wrong camera:
+1. With a recorder page open, click on the "Settings" under the video recorder
+2. Under "Devices", click the dropdown to select the appropriate camera source
+
+MICROPHONE ISSUES
+-----------------
+My mic isn't being detected:
+1. With a recorder page open, click on the "Settings" under the video recorder
+2. Under "Devices", click the dropdown for the "Microphone"
+3. Make sure the appropriate microphone source is selected
+4. You will see the orange bars moving when you speak on the bottom right of the video recorder if a mic source is active
+
+SCORING ISSUES
+--------------
+Why are my eye contact, facial expression, and gesture scores not registering?
+Here are some simple steps to ensure that your video is getting processed correctly:
+1. Make sure you are in a well lit area
+2. Make sure your entire head is visible in the video frame
+3. Make sure that you are sitting close enough to the camera and not standing far away
+4. Make sure your video recording settings have the appropriate camera device selected
+
+SUPPORT
+=======
+Contact Information:
+- Email: contact@skillpulse.co or info@skillpulse.co
+- Hours: Monday-Friday, 9:00AM - 6:00PM ET
+- Response Time: Within 24 hours
+
+A member of our staff will get back to you within 24 hours during business hours.
