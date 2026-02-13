@@ -3,7 +3,7 @@ SKILLPULSE COMPLETE USER GUIDE
 
 CONTACT INFORMATION
 ------------------
-Email: contact@skillpulse.co
+Email: contact@example.com
 Address: 160 N Craig ST, STE 204, Pittsburgh, PA USA 15213
 Support Hours: Monday-Friday, 9:00AM - 6:00PM ET
 Response Time: Within 24 hours
@@ -132,7 +132,7 @@ How to switch between the user and manager portal:
 3. Then on "Account" in the left area
 4. Then switch the toggle for the "Manager Portal"
 
-Note: If you do not see the "Manager Portal" toggle, it means your account does not have "Manager" permissions. Reach out to another "Manager" on your team to request them to change your role on the team. If you are not in a team and need access to the "Manager Portal", reach out to SkillPulse at info@skillpulse.co.
+Note: If you do not see the "Manager Portal" toggle, it means your account does not have "Manager" permissions. Reach out to another "Manager" on your team to request them to change your role on the team. If you are not in a team and need access to the "Manager Portal", reach out to SkillPulse at info@example.com.
 
 TEAM MANAGEMENT
 ---------------
@@ -293,7 +293,7 @@ Here are some simple steps to ensure that your video is getting processed correc
 SUPPORT
 =======
 Contact Information:
-- Email: contact@skillpulse.co or info@skillpulse.co
+- Email: contact@example.com or info@example.com
 - Hours: Monday-Friday, 9:00AM - 6:00PM ET
 - Response Time: Within 24 hours
 

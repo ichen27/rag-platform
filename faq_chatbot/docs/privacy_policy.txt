@@ -1,7 +1,7 @@
 SkillPulse Privacy Policy
 Effective Date: August 20, 2023
 
-This Privacy Policy applies to information that The SkillPulse, a Delaware corporation (“SkillPulse,” “our,” “we” or “us”) collects on www.skillpulse.co or any related website, mobile application, or service in or to which this Agreement is linked or referenced (collectively, the “Services”).
+This Privacy Policy applies to information that The SkillPulse, a Delaware corporation (“SkillPulse,” “our,” “we” or “us”) collects on www.example.com or any related website, mobile application, or service in or to which this Agreement is linked or referenced (collectively, the “Services”).
 
 Your privacy is important to us. Please read this Privacy Policy to learn about the information that SkillPulse collects from you and how SkillPulse uses that information. By using the Services, you consent to the practices described in this Privacy Policy.
 
@@ -105,13 +105,13 @@ SkillPulse may share Personal Data if SkillPulse is involved in a merger, sale, 
 
 Applicable law may require SkillPulse to disclose your Personal Data if: (i) reasonably necessary to comply with legal process (such as a court order, subpoena or search warrant) or other legal requirements; (ii) disclosure would mitigate SkillPulse’s liability in an actual or threatened lawsuit; (iii) necessary to protect legal rights of SkillPulse, users, customers, business partners or other interested parties; or (iv) necessary for the prevention or detection of crime (subject in each case to applicable law).
 
-California Shine the Light Law: California Civil Code Section 1798.83 permits users who are California residents to obtain from us once a year, free of charge, a list of third parties to whom we have disclosed personal information (if any) for direct marketing purposes in the preceding calendar year. If you are a California resident and you wish to make such a request, please send an e-mail with “California Privacy Rights” in the subject line to info@skillpulse.co or write us at: SkillPulse, 160 N Craig ST, STE 204, Pittsburgh, PA 15213.
+California Shine the Light Law: California Civil Code Section 1798.83 permits users who are California residents to obtain from us once a year, free of charge, a list of third parties to whom we have disclosed personal information (if any) for direct marketing purposes in the preceding calendar year. If you are a California resident and you wish to make such a request, please send an e-mail with “California Privacy Rights” in the subject line to info@example.com or write us at: SkillPulse, 123 Main St, Suite 100, New York, NY 10001.
 
 Children’s Privacy
 
 The Services are not directed to or intended for use by minors. Consistent with the requirements of applicable law, if we learn that we have received any information directly from a minor without his or her parent’s verified consent, we will use that information only to respond directly to that child (or his or her parent or legal guardian) to inform the minor that he or she cannot use the Services and subsequently will delete that information.
 
-California Minors: While the Service is not intended for anyone under the age of 18, if you are a California resident who is under age 18 and you are unable to remove publicly-available content that you have submitted to us, you may request removal by contacting us at: info@skillpulse.co. When requesting removal, you must be specific about the information you want removed and provide us with specific information, such as the URL for each page where the information was entered, so that we can find it. We are not required to remove any content or information that: (1) federal or state law requires us or a third party to maintain; (2) was not posted by you; (3) is anonymized so that you cannot be identified; (4) you don’t follow our instructions for removing or requesting removal; or (5) you received compensation or other consideration for providing the Content or information. Removal of your content or information from the Service does not ensure complete or comprehensive removal of that content or information from our systems or the systems of our service providers. We are not required to delete the content or information posted by you; our obligations under California law are satisfied so long as we anonymize the content or information or render it invisible to other users and the public.
+California Minors: While the Service is not intended for anyone under the age of 18, if you are a California resident who is under age 18 and you are unable to remove publicly-available content that you have submitted to us, you may request removal by contacting us at: info@example.com. When requesting removal, you must be specific about the information you want removed and provide us with specific information, such as the URL for each page where the information was entered, so that we can find it. We are not required to remove any content or information that: (1) federal or state law requires us or a third party to maintain; (2) was not posted by you; (3) is anonymized so that you cannot be identified; (4) you don’t follow our instructions for removing or requesting removal; or (5) you received compensation or other consideration for providing the Content or information. Removal of your content or information from the Service does not ensure complete or comprehensive removal of that content or information from our systems or the systems of our service providers. We are not required to delete the content or information posted by you; our obligations under California law are satisfied so long as we anonymize the content or information or render it invisible to other users and the public.
 
 Security of Personal Data
 
@@ -125,7 +125,7 @@ We retain Personal Data in identifiable form only for as long as necessary to fu
 
 Your Choices About Your Personal Data
 
-Accessing or Updating Your Personal Information – The easiest way to correct or delete certain Personal Data that you have provided to the Services is to log in to your account and enter the necessary changes in your profile settings. If you have additional questions regarding access to your Personal Data or to correct an error or omission in your Personal Data by contacting us at info@skillpulse.co or write us at: SkillPulse, 160 N Craig ST, STE 204., Pittsburgh, PA 15213. We will make good faith efforts to resolve requests to correct inaccurate information except where the request is unreasonable, requires disproportionate technical effort or expense, jeopardizes the privacy of others, or would be impractical. If you are not a registered user, SkillPulse may take reasonable steps to verify your identity before providing access to Personal Data.
+Accessing or Updating Your Personal Information – The easiest way to correct or delete certain Personal Data that you have provided to the Services is to log in to your account and enter the necessary changes in your profile settings. If you have additional questions regarding access to your Personal Data or to correct an error or omission in your Personal Data by contacting us at info@example.com or write us at: SkillPulse, 123 Main St, Suite 100, New York, NY 10001. We will make good faith efforts to resolve requests to correct inaccurate information except where the request is unreasonable, requires disproportionate technical effort or expense, jeopardizes the privacy of others, or would be impractical. If you are not a registered user, SkillPulse may take reasonable steps to verify your identity before providing access to Personal Data.
 
 Notice to International Users
 
@@ -137,10 +137,10 @@ If we change this Privacy Policy, we will post the updated Privacy Policy and it
 
 How to Contact Us
 
-If you have any questions, comments, or concerns about how we handle your Personal Data, then you may contact us at info@skillpulse.co or write to us at:
+If you have any questions, comments, or concerns about how we handle your Personal Data, then you may contact us at info@example.com or write to us at:
 
 SkillPulse
 160 N Craig ST, STE 204
 Pittsburgh, PA USA 15213
 +1 (412) 228-0289
-info@skillpulse.co
+info@example.com
